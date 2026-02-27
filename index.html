@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SetSail Academic Writing Course - Trial Class Practice</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .exercise-card {
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+        .exercise-card:focus-within {
+            border-color: #0ea5e9;
+            transform: translateY(-2px);
+        }
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+            line-height: 1.6;
+        }
+        .instruction-box {
+            background-color: #f0f9ff;
+            border-left: 4px solid #bae6fd;
+            padding: 1rem;
+            font-size: 0.9rem;
+            color: #0369a1;
+            margin-bottom: 1.5rem;
+            border-radius: 0 0.75rem 0.75rem 0;
+        }
+        .prompt-text {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            padding: 1.25rem;
+            border-radius: 0.75rem;
+            font-size: 0.95rem;
+            color: #334155;
+            margin-bottom: 1rem;
+            line-height: 1.7;
+        }
+        @media print {
+            .no-print { display: none; }
+            body { background: white; }
+            .exercise-card { border: 1px solid #e2e8f0; break-inside: avoid; shadow: none; }
+            textarea, input { background: transparent !important; border: 1px solid #cbd5e1 !important; }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 min-h-screen pb-20">
+
+    <!-- Header -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-10 no-print">
+        <div class="max-w-4xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="bg-sky-600 p-2 rounded-lg">
+                    <i data-lucide="anchor" class="w-5 h-5 text-white"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold text-sky-600 tracking-tight leading-none">SetSail Academic Writing</h1>
+                    <p class="text-[10px] text-slate-500 uppercase font-bold mt-1">Trial Class: Paragraphs & Topic Sentences</p>
+                </div>
+            </div>
+            <div class="flex gap-3">
+                <button onclick="window.print()" class="p-2 text-slate-500 hover:text-sky-600 transition-colors" title="Print to PDF">
+                    <i data-lucide="printer" class="w-5 h-5"></i>
+                </button>
+                <button onclick="clearAll()" class="p-2 text-slate-500 hover:text-red-600 transition-colors" title="Clear All">
+                    <i data-lucide="trash-2" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-6 pt-12 space-y-16">
+        
+        <!-- SECTION 1: PARAGRAPH DIVISION -->
+        <section class="space-y-8">
+            <div class="border-l-4 border-sky-500 pl-4">
+                <h2 class="text-3xl font-black uppercase tracking-tighter italic text-slate-800">Paragraphs and Topic Sentences</h2>
+            </div>
+
+            <div class="exercise-card bg-white p-8 rounded-2xl shadow-sm border border-slate-200 space-y-6">
+                <div class="flex items-start gap-4">
+                    <div class="bg-sky-100 p-3 rounded-xl text-sky-600">
+                        <i data-lucide="scissors" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold">Practice 1: Paragraph Division</h3>
+                        <p class="text-slate-600 text-sm mt-1">Divide the following text into logical paragraphs and underline the topic sentence in each.</p>
+                    </div>
+                </div>
+
+                <div class="instruction-box">
+                    <strong>Instructions:</strong> Use the editor below to break the text apart. You can use underscores (<u>example</u>) or brackets [Topic Sentence] to identify your topic sentences.
+                </div>
+
+                <textarea id="trial2_freud_division" class="w-full p-6 rounded-xl border border-slate-200 focus:ring-4 focus:ring-sky-500/10 focus:border-sky-500 outline-none bg-slate-50/50 transition-all font-serif leading-relaxed text-slate-700" 
+                    placeholder="Divide the text here...">Sigmund Freud, the father of psychoanalysis, made many contributions to the science of psychology. One of his greatest contributions was his theory of the personality. According to Freud, the human personality is made up of three parts: the id, the ego, and the superego. The id is the part of the personality that exists only in the subconscious. According to Freud, the id has no direct contact with the reality. It is the innermost core of our personality and operates according to the pleasure principle. That is, it seeks immediate gratification for its desires, regardless of external realities or consequences. It is not even aware that external realities or consequences exist. The ego develops from the id and is the part of the personality in contact with the real world. The ego is conscious and therefore aims to satisfy the subconscious desire of the id as best it can within the individual’s environment. When it can’t satisfy those desires, it tried to control or suppress the id. The ego functions according to the reality principle. The superego is the third and final part of the personality to develop. This part of the personality contains our moral values and ideals, our notion of what’s right and wrong. The superego gives us the “rules” that help the ego control the id. For example, a child wants a toy that belongs to another child (id). He checks his environment to see if it’s possible to take that toy (ego). He can, and does. Then, he remembers that it’s wrong to take something that belongs to someone else (superego) and returns the toy.</textarea>
+            </div>
+        </section>
+
+        <!-- SECTION 2: TOPIC SENTENCE WRITING -->
+        <section class="space-y-8">
+            <div class="border-l-4 border-sky-500 pl-4">
+                <h2 class="text-3xl font-black uppercase tracking-tighter italic text-slate-800">Practice 2: Topic Sentence Creation</h2>
+            </div>
+
+            <div class="exercise-card bg-white p-8 rounded-2xl shadow-sm border border-slate-200 space-y-12">
+                <div class="flex items-start gap-4">
+                    <div class="bg-amber-100 p-3 rounded-xl text-amber-600">
+                        <i data-lucide="highlighter" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold">Practice 2: Writing Topic Sentences</h3>
+                        <p class="text-slate-600 text-sm mt-1">Write an original topic sentence for each paragraph below. <strong>Bold</strong> your topic sentence.</p>
+                    </div>
+                </div>
+
+                <!-- Paragraph 1 -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-2">
+                        <span class="bg-sky-600 text-white text-[10px] font-bold px-2 py-0.5 rounded-full uppercase">Paragraph A</span>
+                    </div>
+                    <textarea id="trial2_ts_a" class="w-full p-4 rounded-xl border-2 border-dashed border-sky-100 focus:border-sky-400 outline-none bg-sky-50/20 font-bold" placeholder="Write your bolded topic sentence here..."></textarea>
+                    <div class="prompt-text">
+                        "The government’s Bureau of Labor Statistics (BLS) reports that employment in child daycare services will grow over 300% in the next decade. In 2002, about 750,000 people worked in child daycare services. By 2012, that number is expected to be about 1,050,000—an increase of more than 300,000 jobs."
+                    </div>
+                </div>
+
+                <!-- Paragraph 2 -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-2">
+                        <span class="bg-sky-600 text-white text-[10px] font-bold px-2 py-0.5 rounded-full uppercase">Paragraph B</span>
+                    </div>
+                    <textarea id="trial2_ts_b" class="w-full p-4 rounded-xl border-2 border-dashed border-sky-100 focus:border-sky-400 outline-none bg-sky-50/20 font-bold" placeholder="Write your bolded topic sentence here..."></textarea>
+                    <div class="prompt-text">
+                        "When I was in kindergarten, I wanted to be an astronaut. When I was in junior high school, I wanted to be a doctor. When I was in high school, I wanted to be a teacher. Today, I’m 35 and I’m a firefighter."
+                    </div>
+                </div>
+
+                <!-- Paragraph 3 -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-2">
+                        <span class="bg-sky-600 text-white text-[10px] font-bold px-2 py-0.5 rounded-full uppercase">Paragraph C</span>
+                    </div>
+                    <textarea id="trial2_ts_c" class="w-full p-4 rounded-xl border-2 border-dashed border-sky-100 focus:border-sky-400 outline-none bg-sky-50/20 font-bold" placeholder="Write your bolded topic sentence here..."></textarea>
+                    <div class="prompt-text">
+                        "The proposed tax referendum will not reduce taxes for middle-income families. In fact, middle-income families with children will pay 10% more per year, and families without children will pay 20% more. Further, the referendum actually decreases taxes for the wealthiest tax bracket. Taxpayers in the highest income bracket will pay 10% less per year if the referendum is passed."
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Action -->
+        <div class="pt-8 flex justify-center no-print">
+            <button onclick="window.print()" class="flex items-center gap-3 px-10 py-5 bg-sky-600 hover:bg-sky-700 text-white font-bold rounded-2xl shadow-xl shadow-sky-200 transition-all transform hover:-translate-y-1 active:scale-95">
+                <i data-lucide="printer" class="w-6 h-6"></i>
+                Download Completed Exercises
+            </button>
+        </div>
+    </main>
+
+    <footer class="max-w-4xl mx-auto px-6 py-12 text-center text-slate-400 text-sm">
+        <p>© 2024 SetSail Academic Writing Course. Progress is automatically saved locally.</p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        // Persistence Logic
+        const inputIds = [
+            'trial2_freud_division', 'trial2_ts_a', 'trial2_ts_b', 'trial2_ts_c'
+        ];
+
+        window.onload = () => {
+            inputIds.forEach(id => {
+                const el = document.getElementById(id);
+                if (!el) return;
+                const saved = localStorage.getItem('setsail_trial2_' + id);
+                if (saved) el.value = saved;
+                el.addEventListener('input', (e) => localStorage.setItem('setsail_trial2_' + id, e.target.value));
+            });
+        };
+
+        function clearAll() {
+            if (confirm('Clear all exercises in this trial lesson?')) {
+                inputIds.forEach(id => {
+                    const el = document.getElementById(id);
+                    if (el) {
+                        if (id === 'trial2_freud_division') {
+                            el.value = "Sigmund Freud, the father of psychoanalysis, made many contributions to the science of psychology. One of his greatest contributions was his theory of the personality. According to Freud, the human personality is made up of three parts: the id, the ego, and the superego. The id is the part of the personality that exists only in the subconscious. According to Freud, the id has no direct contact with the reality. It is the innermost core of our personality and operates according to the pleasure principle. That is, it seeks immediate gratification for its desires, regardless of external realities or consequences. It is not even aware that external realities or consequences exist. The ego develops from the id and is the part of the personality in contact with the real world. The ego is conscious and therefore aims to satisfy the subconscious desire of the id as best it can within the individual’s environment. When it can’t satisfy those desires, it tried to control or suppress the id. The ego functions according to the reality principle. The superego is the third and final part of the personality to develop. This part of the personality contains our moral values and ideals, our notion of what’s right and wrong. The superego gives us the “rules” that help the ego control the id. For example, a child wants a toy that belongs to another child (id). He checks his environment to see if it’s possible to take that toy (ego). He can, and does. Then, he remembers that it’s wrong to take something that belongs to someone else (superego) and returns the toy.";
+                        } else {
+                            el.value = '';
+                        }
+                    }
+                    localStorage.removeItem('setsail_trial2_' + id);
+                });
+            }
+        }
+    </script>
+</body>
+</html>
